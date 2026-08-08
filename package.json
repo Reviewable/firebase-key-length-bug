@@ -1,0 +1,11 @@
+{
+  "name": "firebase-parent-write-path-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node repro.mjs"
+  },
+  "dependencies": {
+    "firebase": "12.13.0"
+  }
+}
